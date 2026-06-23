@@ -70,7 +70,7 @@ console.log(miSaludo.toUpperCase())
 //METODO 'toLowerCase()' --> PASA TODO EL CONTENIDO A MINUSCULAS, ES NECESARIO EL PARENTESIS PORQUE ES UN METODO PERO EN ESTE CASO NO NECESITA NINGUNA INFO
 console.log(miSaludo.toLowerCase())
 
-// console.log(longitudCadena)
+console.log(longitudCadena)
 
 
 //OPERATIVA DE GRABACION EN LA MISMA VARIABLE
